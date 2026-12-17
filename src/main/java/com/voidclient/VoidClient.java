@@ -20,7 +20,7 @@ public final class VoidClient implements ClientModInitializer {
         openMenu = KeyBindingHelper.registerKeyBinding(new KeyMapping(
                 "key.voidclient.open_menu",
                 InputConstants.Type.KEYSYM,
-                InputConstants.KEY_RIGHT_SHIFT,
+                org.lwjgl.glfw.GLFW.GLFW_KEY_RIGHT_SHIFT,
                 CATEGORY
         ));
 
